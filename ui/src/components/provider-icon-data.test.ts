@@ -14,6 +14,7 @@ describe("model provider labels", () => {
     ["acp-copilot", "GitHub Copilot CLI"],
     ["tencent-tokenhub", "Tencent TokenHub"],
     ["vllm", "vLLM"],
+    ["cysuo", "Cysuo"],
   ])("renders provider %s as display text", (provider, label) => {
     expect(providerDisplayLabel(provider)).toBe(label);
   });

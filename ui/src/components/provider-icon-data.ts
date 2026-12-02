@@ -24,6 +24,7 @@ const PROVIDER_ICON_NAMES = new Set([
   "copilot",
   "crof",
   "crossmodel",
+  "cysuo",
   "cursor",
   "deepgram",
   "deepinfra",
